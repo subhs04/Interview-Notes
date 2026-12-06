@@ -104,13 +104,13 @@
 
 | ID | Topic | Priority | Note Status | Folder / Roadmap | Revised | Confidence | My Comments |
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
-| MS-01 | Monolith vs Modular Monolith vs Microservices (Decomposition, Bounded Contexts, Strangler Fig) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| MS-02 | Inter-Service Communication (REST Best Practices, Idempotency, Versioning, gRPC vs REST vs GraphQL) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| MS-03 | Distributed Data & Transactions (DB-per-Service, Saga Choreography vs Orchestration, CQRS, 2PC) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| MS-04 | Resilience Patterns (Circuit Breaker, Retry + Jitter, Bulkhead, Timeout, Rate Limiting) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| MS-05 | Distributed Systems Theory (CAP, PACELC, Eventual Consistency, Consistent Hashing, Dist. Locks) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| MS-06 | API Gateway, Service Discovery, Load Balancing (L4/L7) & BFF Pattern | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| MS-07 | Service Mesh (Istio/Envoy Sidecar) & Multi-Tenancy Concepts | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
+| MS-01 | Monolith vs Modular Monolith vs Microservices (Decomposition, Bounded Contexts, Strangler Fig) | 🔴 Must-Know | Drafted | [Microservices/roadmap.md](Microservices/roadmap.md) | ☐ | — | |
+| MS-02 | Inter-Service Communication (REST Best Practices, Idempotency, Versioning, gRPC vs REST vs GraphQL) | 🔴 Must-Know | Roadmap Ready | [Microservices/roadmap.md](Microservices/roadmap.md) | ☐ | — | |
+| MS-03 | Distributed Data & Transactions (DB-per-Service, Saga Choreography vs Orchestration, CQRS, 2PC) | 🔴 Must-Know | Roadmap Ready | [Microservices/roadmap.md](Microservices/roadmap.md) | ☐ | — | |
+| MS-04 | Resilience Patterns (Circuit Breaker, Retry + Jitter, Bulkhead, Timeout, Rate Limiting) | 🔴 Must-Know | Roadmap Ready | [Microservices/roadmap.md](Microservices/roadmap.md) | ☐ | — | |
+| MS-05 | Distributed Systems Theory (CAP, PACELC, Eventual Consistency, Consistent Hashing, Dist. Locks) | 🔴 Must-Know | Roadmap Ready | [Microservices/roadmap.md](Microservices/roadmap.md) | ☐ | — | |
+| MS-06 | API Gateway, Service Discovery, Load Balancing (L4/L7) & BFF Pattern | 🔴 Must-Know | Roadmap Ready | [Microservices/roadmap.md](Microservices/roadmap.md) | ☐ | — | |
+| MS-07 | Service Mesh (Istio/Envoy Sidecar) & Multi-Tenancy Concepts | 🟡 Good-to-Have | Roadmap Ready | [Microservices/roadmap.md](Microservices/roadmap.md) | ☐ | — | |
 
 ---
 
