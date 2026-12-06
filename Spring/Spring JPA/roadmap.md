@@ -1,6 +1,6 @@
 # Spring Data JPA & Hibernate — Topic Roadmap
 
-> **Folder:** `Spring JPA/`  
+> **Folder:** `Spring/Spring JPA/`  
 > **Tracker IDs:** `S-04` (Spring Data JPA & `@Transactional`) + `D-04` (Hibernate / JPA Internals)  
 > **Target Depth:** Senior / Staff Backend Engineer (14 YoE) — hands-on Spring Boot 3.x refresher + production internals & failure modes.
 
@@ -51,7 +51,7 @@ All code examples, annotations, and configuration properties in this topic targe
 
 ## 3. Shared Domain Model
 
-Every code snippet, query, and diagram in `Spring JPA/notes/` reuses this **Order Management** domain for continuity:
+Every code snippet, query, and diagram in `Spring/Spring JPA/notes/` reuses this **Order Management** domain for continuity:
 
 ```text
 ┌──────────────┐       1 : N       ┌──────────────┐       1 : N       ┌──────────────┐

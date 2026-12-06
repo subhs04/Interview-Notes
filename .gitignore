@@ -1,0 +1,9 @@
+# Generated PDFs and export artifacts
+*.pdf
+pdf/
+
+# Local utility scripts
+scripts/
+
+# macOS / IDE noise
+.DS_Store
