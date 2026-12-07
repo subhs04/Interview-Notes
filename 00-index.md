@@ -50,12 +50,12 @@
 | ID | Topic | Priority | Note Status | Folder / Roadmap | Revised | Confidence | My Comments |
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
 | J-01 | Concurrency & Multithreading (10-part series) | 🔴 Must-Know | Needs Revision | [Core Java/Concurrency/README.md](Core%20Java/Concurrency/README.md) | ☐ | — | Existing draft (10 files) — align to new structure & revise |
-| J-02 | JVM Architecture, Memory Areas & Garbage Collection (G1, ZGC, OOM, Dumps) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| J-03 | Modern Java (Java 8 → 17 → 21: Streams, Records, Sealed, Pattern Matching) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| J-04 | Collections Internals (HashMap, TreeMap, equals/hashCode, Fail-Fast/Safe) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| J-05 | Exceptions, Immutability, Generics, String Pool & Serialization Gotchas | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| J-06 | Reflection, Annotations & Dynamic Proxies (JDK vs CGLIB — how Spring works) | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
-| J-07 | Profiling & JVM Diagnostics (JFR, JMC, Thread/Heap Dump Analysis) | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
+| J-02 | JVM Architecture, Memory Areas & Garbage Collection (G1, ZGC, OOM, Dumps) | 🔴 Must-Know | Drafted | [Core Java/roadmap.md](Core%20Java/roadmap.md) | ☐ | — | |
+| J-03 | Modern Java (Java 8 → 17 → 21: Streams, Records, Sealed, Pattern Matching) | 🔴 Must-Know | Drafted | [Core Java/roadmap.md](Core%20Java/roadmap.md) | ☐ | — | |
+| J-04 | Collections Internals (HashMap, TreeMap, equals/hashCode, Fail-Fast/Safe) | 🔴 Must-Know | Drafted | [Core Java/roadmap.md](Core%20Java/roadmap.md) | ☐ | — | |
+| J-05 | Exceptions, Immutability, Generics, String Pool & Serialization Gotchas | 🔴 Must-Know | Drafted | [Core Java/roadmap.md](Core%20Java/roadmap.md) | ☐ | — | |
+| J-06 | Reflection, Annotations & Dynamic Proxies (JDK vs CGLIB — how Spring works) | 🟡 Good-to-Have | Drafted | [Core Java/roadmap.md](Core%20Java/roadmap.md) | ☐ | — | |
+| J-07 | Profiling & JVM Diagnostics (JFR, JMC, Thread/Heap Dump Analysis) | 🟡 Good-to-Have | Drafted | [Core Java/roadmap.md](Core%20Java/roadmap.md) | ☐ | — | |
 
 ---
 
