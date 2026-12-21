@@ -178,10 +178,10 @@
 
 | ID | Topic | Priority | Note Status | Folder / Roadmap | Revised | Confidence | My Comments |
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
-| NG-01 | Angular Core Mental Model (Components, Templates, Binding, Lifecycle Hooks, Standalone vs Modules) | 🔴 Must-Know | Not Started | — | ☐ | — | Bug-fixing depth only |
-| NG-02 | Services, DI, `HttpClient`, Interceptors & RxJS Basics (`Observable`, `pipe`, `switchMap`, leaks) | 🔴 Must-Know | Not Started | — | ☐ | — | Bug-fixing depth only |
-| NG-03 | Routing, Forms, Change Detection & Debugging Angular Bugs (DevTools) | 🔴 Must-Know | Not Started | — | ☐ | — | Bug-fixing depth only |
-| NG-04 | Modern Angular State Concepts (Signals / NgRx High-Level Overview) | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
+| NG-01 | Angular Core Mental Model (Components, Templates, Binding, Lifecycle Hooks, Standalone vs Modules) | 🔴 Must-Know | Drafted | [Angular/roadmap.md](Angular/roadmap.md) | ☐ | — | Bug-fixing depth only |
+| NG-02 | Services, DI, `HttpClient`, Interceptors & RxJS Basics (`Observable`, `pipe`, `switchMap`, leaks) | 🔴 Must-Know | Roadmap Ready | [Angular/roadmap.md](Angular/roadmap.md) | ☐ | — | Bug-fixing depth only |
+| NG-03 | Routing, Forms, Change Detection & Debugging Angular Bugs (DevTools) | 🔴 Must-Know | Roadmap Ready | [Angular/roadmap.md](Angular/roadmap.md) | ☐ | — | Bug-fixing depth only |
+| NG-04 | Modern Angular State Concepts (Signals / NgRx High-Level Overview) | 🟡 Good-to-Have | Roadmap Ready | [Angular/roadmap.md](Angular/roadmap.md) | ☐ | — | |
 
 ---
 
