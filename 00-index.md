@@ -95,8 +95,8 @@
 | M-01 | Messaging Fundamentals (Queue vs Pub/Sub, Delivery Guarantees, Idempotency, DLQ) | 🔴 Must-Know | Drafted | [Messaging/notes/01-messaging-fundamentals.md](Messaging/notes/01-messaging-fundamentals.md) | ☐ | — | |
 | M-02 | Apache Kafka (Partitions, Consumer Groups, Offsets, ISR, Ordering, Spring Kafka) | 🔴 Must-Know | Drafted | [Messaging/notes/02-apache-kafka-internals-and-spring-kafka.md](Messaging/notes/02-apache-kafka-internals-and-spring-kafka.md) | ☐ | — | |
 | M-03 | RabbitMQ & Broker Comparison (Exchanges/Bindings; Kafka vs RabbitMQ vs SQS/SNS) | 🔴 Must-Know | Drafted | [Messaging/notes/03-rabbitmq-and-broker-comparison.md](Messaging/notes/03-rabbitmq-and-broker-comparison.md) | ☐ | — | |
-| M-04 | Event-Driven Patterns (Transactional Outbox, CDC/Debezium, Schema Registry, Event Sourcing) | 🔴 Must-Know | Roadmap Ready | [Messaging/roadmap.md](Messaging/roadmap.md) | ☐ | — | |
-| M-05 | Stream Processing Concepts (Kafka Streams / Windowing Overview) | 🟡 Good-to-Have | Roadmap Ready | [Messaging/roadmap.md](Messaging/roadmap.md) | ☐ | — | |
+| M-04 | Event-Driven Patterns (Transactional Outbox, CDC/Debezium, Schema Registry, Event Sourcing) | 🔴 Must-Know | Drafted | [Messaging/notes/04-event-driven-patterns-outbox-cdc-and-schemas.md](Messaging/notes/04-event-driven-patterns-outbox-cdc-and-schemas.md) | ☐ | — | |
+| M-05 | Stream Processing Concepts (Kafka Streams / Windowing Overview) | 🟡 Good-to-Have | Drafted | [Messaging/notes/05-stream-processing-kafka-streams.md](Messaging/notes/05-stream-processing-kafka-streams.md) | ☐ | — | |
 
 ---
 
