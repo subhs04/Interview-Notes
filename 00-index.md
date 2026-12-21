@@ -189,6 +189,6 @@
 
 | ID | Topic | Priority | Note Status | Folder / Roadmap | Revised | Confidence | My Comments |
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
-| SD-01 | Bridging the 2-Year EA Gap & 14 YoE Behavioral / Leadership Framing (STAR, Trade-offs) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| SD-02 | System Design Framework (Requirements → Capacity → API → Data Model → Diagrams → Deep Dive) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| SD-03 | Walkthrough Case Studies (e.g., Order/Payment System, Notification Service, Rate Limiter) | 🔴 Must-Know | Not Started | — | ☐ | — | Pick 3–4 relevant ones |
+| SD-01 | Bridging the 2-Year EA Gap & 14 YoE Behavioral / Leadership Framing (STAR, Trade-offs) | 🔴 Must-Know | Drafted | [System Design/roadmap.md](System%20Design/roadmap.md) | ☐ | — | |
+| SD-02 | System Design Framework (Requirements → Capacity → API → Data Model → Diagrams → Deep Dive) | 🔴 Must-Know | Roadmap Ready | [System Design/roadmap.md](System%20Design/roadmap.md) | ☐ | — | |
+| SD-03 | Walkthrough Case Studies (e.g., Order/Payment System, Notification Service, Rate Limiter) | 🔴 Must-Know | Roadmap Ready | [System Design/roadmap.md](System%20Design/roadmap.md) | ☐ | — | Pick 3–4 relevant ones |
