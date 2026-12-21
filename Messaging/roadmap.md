@@ -84,9 +84,9 @@ Every Kafka topic, RabbitMQ exchange, Outbox schema, Avro contract, and Stream t
 
 | # | Tracker ID | File | Concept Cluster | Prerequisites | Priority | Status |
 |---|------------|------|----------------|---------------|----------|--------|
-| 01 | `M-01` | `notes/01-messaging-fundamentals.md` | Queue vs Pub/Sub, Delivery Guarantees, Idempotent Consumers, Poison Pills, DLQ & Non-Blocking Retries, Backpressure | None | 🔴 Must-Know | Not Started |
-| 02 | `M-02` | `notes/02-apache-kafka-internals-and-spring-kafka.md` | KRaft, Partitions & Ordering, Replication (`acks=all`/ISR), Idempotent Producer, Consumer Groups & Cooperative Rebalancing, Spring Kafka 3.3 | `01` | 🔴 Must-Know | Not Started |
-| 03 | `M-03` | `notes/03-rabbitmq-and-broker-comparison.md` | RabbitMQ 4.0 Exchanges/Bindings, Quorum Queues, Prefetch QoS, AWS SQS/SNS, Kafka vs RabbitMQ vs SQS/SNS decision matrix | `01`, `02` | 🔴 Must-Know | Not Started |
+| 01 | `M-01` | `notes/01-messaging-fundamentals.md` | Queue vs Pub/Sub, Delivery Guarantees, Idempotent Consumers, Poison Pills, DLQ & Non-Blocking Retries, Backpressure | None | 🔴 Must-Know | Drafted |
+| 02 | `M-02` | `notes/02-apache-kafka-internals-and-spring-kafka.md` | KRaft, Partitions & Ordering, Replication (`acks=all`/ISR), Idempotent Producer, Consumer Groups & Cooperative Rebalancing, Spring Kafka 3.3 | `01` | 🔴 Must-Know | Drafted |
+| 03 | `M-03` | `notes/03-rabbitmq-and-broker-comparison.md` | RabbitMQ 4.0 Exchanges/Bindings, Quorum Queues, Prefetch QoS, AWS SQS/SNS, Kafka vs RabbitMQ vs SQS/SNS decision matrix | `01`, `02` | 🔴 Must-Know | Drafted |
 | 04 | `M-04` | `notes/04-event-driven-patterns-outbox-cdc-and-schemas.md` | Dual-Write, Transactional Outbox, Debezium 2.7 CDC, Schema Registry (Avro/Protobuf compatibility), Event Sourcing & CQRS | `02` | 🔴 Must-Know | Not Started |
 | 05 | `M-05` | `notes/05-stream-processing-kafka-streams.md` | Kafka Streams Topology, RocksDB State Stores, Event vs Processing Time, Windowing & Grace Periods, EOS v2, Streams vs Flink | `02`, `04` | 🟡 Good-to-Have | Not Started |
 | 06 | `M-01`–`M-05` | `notes/06-patterns-and-interview-qa.md` | Broker & pattern decision cheatsheet, production incident playbooks, 14 YoE interview Q&A | `01`–`05` | 🔴 Must-Know | Not Started |
