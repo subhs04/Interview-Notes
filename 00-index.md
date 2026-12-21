@@ -144,8 +144,8 @@
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
 | AC-01 | SOLID Principles & Real-World Backend Design Patterns (Strategy, Factory, Proxy, Builder, etc.) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AC-02 | Architectural Styles (Layered, Hexagonal/Ports & Adapters, Clean, Event-Driven) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
-| AC-03 | Domain-Driven Design (DDD) Essentials (Bounded Context, Aggregates, Entities vs VOs, Events) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
-| AC-04 | NFRs, Quality Attributes & Trade-off Analysis (Scalability, Availability, Latency, Cost, ADRs) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
+| AC-03 | Domain-Driven Design (DDD) Essentials (Bounded Context, Aggregates, Entities vs VOs, Events) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
+| AC-04 | NFRs, Quality Attributes & Trade-off Analysis (Scalability, Availability, Latency, Cost, ADRs) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AC-05 | Enterprise Architecture Reference: ERP Systems | 🟡 Good-to-Have | Drafted | [Architecture/ERP/01_ERP_Systems_Overview.md](Architecture/ERP/01_ERP_Systems_Overview.md) | ☐ | — | Existing domain note |
 | AC-06 | Enterprise Architecture Reference: Telecom BSS / Billing | 🟡 Good-to-Have | Drafted | [Architecture/Telecom/BSS/01_Billing_Systems.md](Architecture/Telecom/BSS/01_Billing_Systems.md) | ☐ | — | Existing domain note |
 
