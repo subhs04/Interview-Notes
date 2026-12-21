@@ -79,6 +79,6 @@ Extends the **Order Management** domain used across `Spring/` into a realistic *
 | 03 | `MS-03` | `notes/03-distributed-data-and-transactions.md` | DB-per-Service, 2PC pitfalls, Saga (Choreography vs Orchestration), Dual-Write & Transactional Outbox, CQRS | `01`, `02` | 🔴 Must-Know | Drafted |
 | 04 | `MS-04` | `notes/04-resilience-patterns.md` | Timeouts, Retries + Jitter, Circuit Breaker, Bulkhead, Rate Limiting, Load Shedding, Resilience4j ordering | `02` | 🔴 Must-Know | Drafted |
 | 05 | `MS-05` | `notes/05-distributed-systems-theory.md` | Fallacies, CAP/PACELC, Consistency models, Consistent Hashing, Distributed Locks & Fencing Tokens, Clocks & IDs | `03`, `04` | 🔴 Must-Know | Drafted |
-| 06 | `MS-06` | `notes/06-api-gateway-discovery-load-balancing-and-bff.md` | API Gateway, BFF, Client vs Server Service Discovery, L4 vs L7 LB, Health Checks & Graceful Shutdown | `02`, `04` | 🔴 Must-Know | Not Started |
-| 07 | `MS-07` | `notes/07-service-mesh-and-multi-tenancy.md` | Istio/Envoy Sidecar vs Ambient Mesh, mTLS, Traffic Shifting, Multi-Tenancy (Silo/Bridge/Pool) | `06` | 🟡 Good-to-Have | Not Started |
-| 08 | `MS-01`–`MS-07` | `notes/08-patterns-and-interview-qa.md` | Architecture decision cheatsheet, production failure scenarios, senior/staff interview Q&A | `01`–`07` | 🔴 Must-Know | Not Started |
+| 06 | `MS-06` | `notes/06-api-gateway-discovery-load-balancing-and-bff.md` | API Gateway, BFF, Client vs Server Service Discovery, L4 vs L7 LB, Health Checks & Graceful Shutdown | `02`, `04` | 🔴 Must-Know | Drafted |
+| 07 | `MS-07` | `notes/07-service-mesh-and-multi-tenancy.md` | Istio/Envoy Sidecar vs Ambient Mesh, mTLS, Traffic Shifting, Multi-Tenancy (Silo/Bridge/Pool) | `06` | 🟡 Good-to-Have | Drafted |
+| 08 | `MS-01`–`MS-07` | `notes/08-patterns-and-interview-qa.md` | Architecture decision cheatsheet, production failure scenarios, senior/staff interview Q&A | `01`–`07` | 🔴 Must-Know | Drafted |
