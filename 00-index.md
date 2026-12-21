@@ -68,9 +68,9 @@
 | S-03 | Spring MVC & Web (DispatcherServlet, Filters vs Interceptors, `@ControllerAdvice`, RestClient) | 🔴 Must-Know | Drafted | [Spring/Spring MVC/roadmap.md](Spring/Spring%20MVC/roadmap.md) | ☐ | — | |
 | S-04 | Spring Data JPA & `@Transactional` (Propagation, Isolation, Rollback, Proxy Pitfalls) | 🔴 Must-Know | Drafted | [Spring/Spring JPA/roadmap.md](Spring/Spring%20JPA/roadmap.md) | ☐ | — | |
 | S-05 | Spring Security 6 (Filter Chain, AuthN/AuthZ, JWT, OAuth2/OIDC, CORS/CSRF) | 🔴 Must-Know | Drafted | [Spring/Spring Security/roadmap.md](Spring/Spring%20Security/roadmap.md) | ☐ | — | |
-| S-06 | Spring Cloud (Config, Discovery, Gateway, Resilience4j) | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
-| S-07 | Spring Batch (Chunk vs Tasklet, Restartability, Partitioning) | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
-| S-08 | Spring WebFlux & Reactive (Conceptual: WebFlux vs Java 21 Virtual Threads) | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
+| S-06 | Spring Cloud (Config, Discovery, Gateway, Resilience4j) | 🟡 Good-to-Have | Drafted | [Spring/Spring Advanced/roadmap.md](Spring/Spring%20Advanced/roadmap.md) | ☐ | — | |
+| S-07 | Spring Batch (Chunk vs Tasklet, Restartability, Partitioning) | 🟡 Good-to-Have | Drafted | [Spring/Spring Advanced/roadmap.md](Spring/Spring%20Advanced/roadmap.md) | ☐ | — | |
+| S-08 | Spring WebFlux & Reactive (Conceptual: WebFlux vs Java 21 Virtual Threads) | 🟡 Good-to-Have | Roadmap Ready | [Spring/Spring Advanced/roadmap.md](Spring/Spring%20Advanced/roadmap.md) | ☐ | — | |
 
 ---
 
