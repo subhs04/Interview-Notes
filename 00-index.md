@@ -157,9 +157,9 @@
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
 | CL-01 | AWS Core Backend Services (EC2, ECS/EKS, Lambda, S3, RDS, DynamoDB, SQS/SNS, IAM, VPC/ALB) | 🔴 Must-Know | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
 | CL-02 | Cloud Foundry Essentials (Buildpacks, `manifest.yml`, Diego, VCAP_SERVICES, Blue/Green) | 🔴 Must-Know | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
-| CL-03 | Docker & Kubernetes Essentials (Multi-stage builds, Pods, Deployments, Services, Probes, HPA) | 🔴 Must-Know | Roadmap Ready | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
-| CL-04 | Observability (Structured Logging, Metrics/Micrometer, Distributed Tracing/OTel, SLIs/SLOs) | 🔴 Must-Know | Roadmap Ready | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
-| CL-05 | CI/CD, Deployment Strategies & 12-Factor App (Blue-Green, Canary, Rolling, Feature Flags) | 🔴 Must-Know | Roadmap Ready | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
+| CL-03 | Docker & Kubernetes Essentials (Multi-stage builds, Pods, Deployments, Services, Probes, HPA) | 🔴 Must-Know | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
+| CL-04 | Observability (Structured Logging, Metrics/Micrometer, Distributed Tracing/OTel, SLIs/SLOs) | 🔴 Must-Know | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
+| CL-05 | CI/CD, Deployment Strategies & 12-Factor App (Blue-Green, Canary, Rolling, Feature Flags) | 🔴 Must-Know | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
 | CL-06 | Infrastructure as Code (Terraform / CloudFormation Conceptual Basics) | 🟡 Good-to-Have | Roadmap Ready | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
 
 ---
