@@ -73,6 +73,6 @@ Each case study connects directly back to the deep mechanics covered earlier in 
 | # | Tracker ID | File | Concept Cluster | Prerequisites | Priority | Status |
 |---|------------|------|----------------|---------------|----------|--------|
 | 01 | `SD-01` | `notes/01-bridging-ea-gap-and-senior-positioning.md` | Bridging the 2-year EA gap, Staff/Principal leadership signals, STAR-L story bank templates & concrete verbal scripts | None *(Start here for narrative & positioning)* | 🔴 Must-Know | Drafted |
-| 02 | `SD-02` | `notes/02-system-design-interview-framework.md` | 45-min System Design execution blueprint, NFR & capacity math, API/ER modeling, C2/Sequence diagramming & deep-dive checklist | `01` | 🔴 Must-Know | Not Started |
-| 03 | `SD-03` | `notes/03-walkthrough-case-studies.md` | Full end-to-end walkthroughs: Order & Payment Platform, Multi-Channel Notification Service, Distributed API Rate Limiter | `01`, `02` | 🔴 Must-Know | Not Started |
-| 04 | `SD-01`–`SD-03` | `notes/04-patterns-and-interview-qa.md` | System Design cheat sheet, Staff/Principal pushback drills & tough follow-up Q&A | `01`–`03` | 🔴 Must-Know | Not Started |
+| 02 | `SD-02` | `notes/02-system-design-interview-framework.md` | 45-min System Design execution blueprint, NFR & capacity math, API/ER modeling, C2/Sequence diagramming & deep-dive checklist | `01` | 🔴 Must-Know | Drafted |
+| 03 | `SD-03` | `notes/03-walkthrough-case-studies.md` | Full end-to-end walkthroughs: Order & Payment Platform, Multi-Channel Notification Service, Distributed API Rate Limiter | `01`, `02` | 🔴 Must-Know | Drafted |
+| 04 | `SD-01`–`SD-03` | `notes/04-patterns-and-interview-qa.md` | System Design cheat sheet, Staff/Principal pushback drills & tough follow-up Q&A | `01`–`03` | 🔴 Must-Know | Drafted |
