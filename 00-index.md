@@ -168,9 +168,9 @@
 
 | ID | Topic | Priority | Note Status | Folder / Roadmap | Revised | Confidence | My Comments |
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
-| ST-01 | API & App Security (OAuth2 Flows, OIDC, JWT Internals, TLS/mTLS, OWASP API Top 10, Secrets) | 🔴 Must-Know | Roadmap Ready | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
-| ST-02 | Backend Testing Strategy (Test Pyramid, JUnit 5, Mockito, Spring Test Slices, Testcontainers) | 🔴 Must-Know | Roadmap Ready | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
-| ST-03 | Contract Testing & Performance/Load Testing Concepts (Pact, k6/JMeter) | 🟡 Good-to-Have | Roadmap Ready | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
+| ST-01 | API & App Security (OAuth2 Flows, OIDC, JWT Internals, TLS/mTLS, OWASP API Top 10, Secrets) | 🔴 Must-Know | Drafted | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
+| ST-02 | Backend Testing Strategy (Test Pyramid, JUnit 5, Mockito, Spring Test Slices, Testcontainers) | 🔴 Must-Know | Drafted | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
+| ST-03 | Contract Testing & Performance/Load Testing Concepts (Pact, k6/JMeter) | 🟡 Good-to-Have | Drafted | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
 
 ---
 
