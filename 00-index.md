@@ -160,7 +160,7 @@
 | CL-03 | Docker & Kubernetes Essentials (Multi-stage builds, Pods, Deployments, Services, Probes, HPA) | 🔴 Must-Know | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
 | CL-04 | Observability (Structured Logging, Metrics/Micrometer, Distributed Tracing/OTel, SLIs/SLOs) | 🔴 Must-Know | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
 | CL-05 | CI/CD, Deployment Strategies & 12-Factor App (Blue-Green, Canary, Rolling, Feature Flags) | 🔴 Must-Know | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
-| CL-06 | Infrastructure as Code (Terraform / CloudFormation Conceptual Basics) | 🟡 Good-to-Have | Roadmap Ready | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
+| CL-06 | Infrastructure as Code (Terraform / CloudFormation Conceptual Basics) | 🟡 Good-to-Have | Drafted | [Cloud and DevOps/roadmap.md](Cloud%20and%20DevOps/roadmap.md) | ☐ | — | |
 
 ---
 
@@ -168,9 +168,9 @@
 
 | ID | Topic | Priority | Note Status | Folder / Roadmap | Revised | Confidence | My Comments |
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
-| ST-01 | API & App Security (OAuth2 Flows, OIDC, JWT Internals, TLS/mTLS, OWASP API Top 10, Secrets) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| ST-02 | Backend Testing Strategy (Test Pyramid, JUnit 5, Mockito, Spring Test Slices, Testcontainers) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| ST-03 | Contract Testing & Performance/Load Testing Concepts (Pact, k6/JMeter) | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
+| ST-01 | API & App Security (OAuth2 Flows, OIDC, JWT Internals, TLS/mTLS, OWASP API Top 10, Secrets) | 🔴 Must-Know | Roadmap Ready | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
+| ST-02 | Backend Testing Strategy (Test Pyramid, JUnit 5, Mockito, Spring Test Slices, Testcontainers) | 🔴 Must-Know | Roadmap Ready | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
+| ST-03 | Contract Testing & Performance/Load Testing Concepts (Pact, k6/JMeter) | 🟡 Good-to-Have | Roadmap Ready | [Security and Testing/roadmap.md](Security%20and%20Testing/roadmap.md) | ☐ | — | |
 
 ---
 
