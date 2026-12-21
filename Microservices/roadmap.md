@@ -75,7 +75,7 @@ Extends the **Order Management** domain used across `Spring/` into a realistic *
 | # | Tracker ID | File | Concept Cluster | Prerequisites | Priority | Status |
 |---|------------|------|----------------|---------------|----------|--------|
 | 01 | `MS-01` | `notes/01-monolith-modular-monolith-and-microservices.md` | Monolith vs Modular Monolith vs Microservices, Conway's Law, Bounded Contexts, Decomposition, Distributed Monolith, Strangler Fig | None | 🔴 Must-Know | Drafted |
-| 02 | `MS-02` | `notes/02-inter-service-communication.md` | Sync vs Async, REST best practices, Idempotency keys, Versioning, gRPC vs REST vs GraphQL, Contract evolution | `01` | 🔴 Must-Know | Not Started |
+| 02 | `MS-02` | `notes/02-inter-service-communication.md` | Sync vs Async, REST best practices, Idempotency keys, Versioning, gRPC vs REST vs GraphQL, Contract evolution | `01` | 🔴 Must-Know | Drafted |
 | 03 | `MS-03` | `notes/03-distributed-data-and-transactions.md` | DB-per-Service, 2PC pitfalls, Saga (Choreography vs Orchestration), Dual-Write & Transactional Outbox, CQRS | `01`, `02` | 🔴 Must-Know | Not Started |
 | 04 | `MS-04` | `notes/04-resilience-patterns.md` | Timeouts, Retries + Jitter, Circuit Breaker, Bulkhead, Rate Limiting, Load Shedding, Resilience4j ordering | `02` | 🔴 Must-Know | Not Started |
 | 05 | `MS-05` | `notes/05-distributed-systems-theory.md` | Fallacies, CAP/PACELC, Consistency models, Consistent Hashing, Distributed Locks & Fencing Tokens, Clocks & IDs | `03`, `04` | 🔴 Must-Know | Not Started |
