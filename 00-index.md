@@ -84,7 +84,7 @@
 | D-04 | Hibernate / JPA Internals (Persistence Context, N+1, Caching, Lazy/Eager, HikariCP) | 🔴 Must-Know | Drafted | [Spring/Spring JPA/roadmap.md](Spring/Spring%20JPA/roadmap.md) | ☐ | — | |
 | D-05 | DB Scaling & Migrations (Read Replicas, Partitioning, Sharding, Flyway/Liquibase, Zero-Downtime) | 🔴 Must-Know | Drafted | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
 | D-06 | NoSQL Fundamentals (Document, Key-Value, Wide-Column — SQL vs NoSQL Trade-offs) | 🔴 Must-Know | Drafted | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
-| D-07 | Search Engines (Elasticsearch / OpenSearch Conceptual Basics) | 🟡 Good-to-Have | Roadmap Ready | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
+| D-07 | Search Engines (Elasticsearch / OpenSearch Conceptual Basics) | 🟡 Good-to-Have | Drafted | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
 
 ---
 
@@ -92,11 +92,11 @@
 
 | ID | Topic | Priority | Note Status | Folder / Roadmap | Revised | Confidence | My Comments |
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
-| M-01 | Messaging Fundamentals (Queue vs Pub/Sub, Delivery Guarantees, Idempotency, DLQ) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| M-02 | Apache Kafka (Partitions, Consumer Groups, Offsets, ISR, Ordering, Spring Kafka) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| M-03 | RabbitMQ & Broker Comparison (Exchanges/Bindings; Kafka vs RabbitMQ vs SQS/SNS) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| M-04 | Event-Driven Patterns (Transactional Outbox, CDC/Debezium, Schema Registry, Event Sourcing) | 🔴 Must-Know | Not Started | — | ☐ | — | |
-| M-05 | Stream Processing Concepts (Kafka Streams / Windowing Overview) | 🟡 Good-to-Have | Not Started | — | ☐ | — | |
+| M-01 | Messaging Fundamentals (Queue vs Pub/Sub, Delivery Guarantees, Idempotency, DLQ) | 🔴 Must-Know | Roadmap Ready | [Messaging/roadmap.md](Messaging/roadmap.md) | ☐ | — | |
+| M-02 | Apache Kafka (Partitions, Consumer Groups, Offsets, ISR, Ordering, Spring Kafka) | 🔴 Must-Know | Roadmap Ready | [Messaging/roadmap.md](Messaging/roadmap.md) | ☐ | — | |
+| M-03 | RabbitMQ & Broker Comparison (Exchanges/Bindings; Kafka vs RabbitMQ vs SQS/SNS) | 🔴 Must-Know | Roadmap Ready | [Messaging/roadmap.md](Messaging/roadmap.md) | ☐ | — | |
+| M-04 | Event-Driven Patterns (Transactional Outbox, CDC/Debezium, Schema Registry, Event Sourcing) | 🔴 Must-Know | Roadmap Ready | [Messaging/roadmap.md](Messaging/roadmap.md) | ☐ | — | |
+| M-05 | Stream Processing Concepts (Kafka Streams / Windowing Overview) | 🟡 Good-to-Have | Roadmap Ready | [Messaging/roadmap.md](Messaging/roadmap.md) | ☐ | — | |
 
 ---
 
