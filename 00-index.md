@@ -136,14 +136,14 @@
 | AD-03 | **Priority 3:** High-Level Architecture & Flow/Activity Diagrams (System topology & business flows) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AD-04 | **Priority 4:** ER Diagrams (Logical vs Physical Data Modeling for System Design) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AD-05 | **Priority 5:** UML Class, Component & Deployment Diagrams (OOP & Infra views) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
-| AD-06 | **Priority 6:** State Machine Diagrams (Order, Payment, Workflow Lifecycles) | 🟡 Good-to-Have | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
+| AD-06 | **Priority 6:** State Machine Diagrams (Order, Payment, Workflow Lifecycles) | 🟡 Good-to-Have | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 
 ### 7B. Core Architectural Concepts
 
 | ID | Topic | Priority | Note Status | Folder / Roadmap | Revised | Confidence | My Comments |
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
-| AC-01 | SOLID Principles & Real-World Backend Design Patterns (Strategy, Factory, Proxy, Builder, etc.) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
-| AC-02 | Architectural Styles (Layered, Hexagonal/Ports & Adapters, Clean, Event-Driven) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
+| AC-01 | SOLID Principles & Real-World Backend Design Patterns (Strategy, Factory, Proxy, Builder, etc.) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
+| AC-02 | Architectural Styles (Layered, Hexagonal/Ports & Adapters, Clean, Event-Driven) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AC-03 | Domain-Driven Design (DDD) Essentials (Bounded Context, Aggregates, Entities vs VOs, Events) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AC-04 | NFRs, Quality Attributes & Trade-off Analysis (Scalability, Availability, Latency, Cost, ADRs) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AC-05 | Enterprise Architecture Reference: ERP Systems | 🟡 Good-to-Have | Drafted | [Architecture/ERP/01_ERP_Systems_Overview.md](Architecture/ERP/01_ERP_Systems_Overview.md) | ☐ | — | Existing domain note |
