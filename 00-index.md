@@ -80,10 +80,10 @@
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
 | D-01 | Relational DB Fundamentals (ACID, Normalization vs Denormalization, Keys/Joins) | 🔴 Must-Know | Drafted | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
 | D-02 | Transactions, Isolation Levels, MVCC & Locking (Optimistic vs Pessimistic, Deadlocks) | 🔴 Must-Know | Drafted | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
-| D-03 | Indexing & Query Optimization (B-Tree, Composite/Covering Indexes, `EXPLAIN`, Pagination) | 🔴 Must-Know | Roadmap Ready | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
+| D-03 | Indexing & Query Optimization (B-Tree, Composite/Covering Indexes, `EXPLAIN`, Pagination) | 🔴 Must-Know | Drafted | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
 | D-04 | Hibernate / JPA Internals (Persistence Context, N+1, Caching, Lazy/Eager, HikariCP) | 🔴 Must-Know | Drafted | [Spring/Spring JPA/roadmap.md](Spring/Spring%20JPA/roadmap.md) | ☐ | — | |
-| D-05 | DB Scaling & Migrations (Read Replicas, Partitioning, Sharding, Flyway/Liquibase, Zero-Downtime) | 🔴 Must-Know | Roadmap Ready | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
-| D-06 | NoSQL Fundamentals (Document, Key-Value, Wide-Column — SQL vs NoSQL Trade-offs) | 🔴 Must-Know | Roadmap Ready | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
+| D-05 | DB Scaling & Migrations (Read Replicas, Partitioning, Sharding, Flyway/Liquibase, Zero-Downtime) | 🔴 Must-Know | Drafted | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
+| D-06 | NoSQL Fundamentals (Document, Key-Value, Wide-Column — SQL vs NoSQL Trade-offs) | 🔴 Must-Know | Drafted | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
 | D-07 | Search Engines (Elasticsearch / OpenSearch Conceptual Basics) | 🟡 Good-to-Have | Roadmap Ready | [Databases/roadmap.md](Databases/roadmap.md) | ☐ | — | |
 
 ---
