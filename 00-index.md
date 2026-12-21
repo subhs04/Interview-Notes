@@ -120,8 +120,8 @@
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
 | C-01 | Caching Strategies (Cache-Aside, Read/Write-Through, Write-Behind, Refresh-Ahead) | 🔴 Must-Know | Drafted | [Caching/roadmap.md](Caching/roadmap.md) | ☐ | — | |
 | C-02 | Cache Invalidation & Pitfalls (TTL, LRU/LFU, Stampede, Penetration, Avalanche, Hot Keys) | 🔴 Must-Know | Drafted | [Caching/roadmap.md](Caching/roadmap.md) | ☐ | — | |
-| C-03 | Caching Tiers & Tools (Caffeine Local vs Redis Distributed, HTTP Caching/ETags, CDN) | 🔴 Must-Know | Roadmap Ready | [Caching/roadmap.md](Caching/roadmap.md) | ☐ | — | |
-| C-04 | Redis Internals & Data Structures (Sorted Sets, Streams, RDB/AOF, Cluster/Sentinel) | 🟡 Good-to-Have | Roadmap Ready | [Caching/roadmap.md](Caching/roadmap.md) | ☐ | — | |
+| C-03 | Caching Tiers & Tools (Caffeine Local vs Redis Distributed, HTTP Caching/ETags, CDN) | 🔴 Must-Know | Drafted | [Caching/roadmap.md](Caching/roadmap.md) | ☐ | — | |
+| C-04 | Redis Internals & Data Structures (Sorted Sets, Streams, RDB/AOF, Cluster/Sentinel) | 🟡 Good-to-Have | Drafted | [Caching/roadmap.md](Caching/roadmap.md) | ☐ | — | |
 
 ---
 
