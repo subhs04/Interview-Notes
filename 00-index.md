@@ -133,9 +133,9 @@
 |----|-------|----------|-------------|------------------|---------|------------|-------------|
 | AD-01 | **Priority 1:** C4 Model (C0 Landscape, C1 Context, C2 Container, C3 Component, C4 Code) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AD-02 | **Priority 2:** Sequence Diagrams (Sync/Async API flows, Auth flows, Saga orchestration) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
-| AD-03 | **Priority 3:** High-Level Architecture & Flow/Activity Diagrams (System topology & business flows) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
-| AD-04 | **Priority 4:** ER Diagrams (Logical vs Physical Data Modeling for System Design) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
-| AD-05 | **Priority 5:** UML Class, Component & Deployment Diagrams (OOP & Infra views) | 🔴 Must-Know | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
+| AD-03 | **Priority 3:** High-Level Architecture & Flow/Activity Diagrams (System topology & business flows) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
+| AD-04 | **Priority 4:** ER Diagrams (Logical vs Physical Data Modeling for System Design) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
+| AD-05 | **Priority 5:** UML Class, Component & Deployment Diagrams (OOP & Infra views) | 🔴 Must-Know | Drafted | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 | AD-06 | **Priority 6:** State Machine Diagrams (Order, Payment, Workflow Lifecycles) | 🟡 Good-to-Have | Roadmap Ready | [Architecture/roadmap.md](Architecture/roadmap.md) | ☐ | — | |
 
 ### 7B. Core Architectural Concepts
